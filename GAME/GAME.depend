@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1774425131 source:c:\users\elev\desktop\dascalu-suteu darius 3 20 2026\game (nu e darius)\main.cpp
+	<iostream>
+	<string>
+	<thread>
+	<chrono>
+	<conio.h>
+	<random>
+
